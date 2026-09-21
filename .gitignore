@@ -1,0 +1,9 @@
+# Ignorar bases de dados
+dataset/
+
+# Ignorar modelos pesados gerados pela IA
+modelos_salvos/
+
+# Ignorar arquivos temporários do Python e Jupyter
+__pycache__/
+.ipynb_checkpoints/
